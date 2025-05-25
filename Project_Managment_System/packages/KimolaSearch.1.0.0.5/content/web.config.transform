@@ -1,0 +1,10 @@
+﻿  <configuration>
+      <configSections>
+       <section name="kimola" type="Kimola.Config.KimolaConfigurationSection, Kimola.Search" />
+      </configSections>
+  
+	  <kimola>
+		<api url="http://api.kimola.com/search/v1" key="1234567890123456" />
+		<document defaultPartSpace="main" defaultCulture="tr" />
+	  </kimola>
+  </configuration>

@@ -1,0 +1,167 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Gestion des emplyers\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F22E85C8-B564-4E18-A3FA-FA0C5353E517}|Gestion des emplyers.csproj|c:\\users\\oroum\\onedrive\\bureau\\logiciel c#\\gestion des emplyers\\secretariat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F22E85C8-B564-4E18-A3FA-FA0C5353E517}|Gestion des emplyers.csproj|solutionrelative:secretariat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F22E85C8-B564-4E18-A3FA-FA0C5353E517}|Gestion des emplyers.csproj|C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Gestion des emplyers\\informatique.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F22E85C8-B564-4E18-A3FA-FA0C5353E517}|Gestion des emplyers.csproj|solutionrelative:informatique.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F22E85C8-B564-4E18-A3FA-FA0C5353E517}|Gestion des emplyers.csproj|C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Gestion des emplyers\\gestion_emp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F22E85C8-B564-4E18-A3FA-FA0C5353E517}|Gestion des emplyers.csproj|solutionrelative:gestion_emp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F22E85C8-B564-4E18-A3FA-FA0C5353E517}|Gestion des emplyers.csproj|C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Gestion des emplyers\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F22E85C8-B564-4E18-A3FA-FA0C5353E517}|Gestion des emplyers.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F22E85C8-B564-4E18-A3FA-FA0C5353E517}|Gestion des emplyers.csproj|C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Gestion des emplyers\\direction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F22E85C8-B564-4E18-A3FA-FA0C5353E517}|Gestion des emplyers.csproj|solutionrelative:direction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F22E85C8-B564-4E18-A3FA-FA0C5353E517}|Gestion des emplyers.csproj|C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Gestion des emplyers\\comptabilit\u00E9.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F22E85C8-B564-4E18-A3FA-FA0C5353E517}|Gestion des emplyers.csproj|solutionrelative:comptabilit\u00E9.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F22E85C8-B564-4E18-A3FA-FA0C5353E517}|Gestion des emplyers.csproj|C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Gestion des emplyers\\informatique.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F22E85C8-B564-4E18-A3FA-FA0C5353E517}|Gestion des emplyers.csproj|solutionrelative:informatique.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F22E85C8-B564-4E18-A3FA-FA0C5353E517}|Gestion des emplyers.csproj|C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Gestion des emplyers\\comptabilit\u00E9.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F22E85C8-B564-4E18-A3FA-FA0C5353E517}|Gestion des emplyers.csproj|solutionrelative:comptabilit\u00E9.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F22E85C8-B564-4E18-A3FA-FA0C5353E517}|Gestion des emplyers.csproj|C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Gestion des emplyers\\secretariat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F22E85C8-B564-4E18-A3FA-FA0C5353E517}|Gestion des emplyers.csproj|solutionrelative:secretariat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "direction.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Gestion des emplyers\\direction.cs",
+              "RelativeDocumentMoniker": "direction.cs",
+              "ToolTip": "C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Gestion des emplyers\\direction.cs [Design]",
+              "RelativeToolTip": "direction.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-18T09:32:06.605Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "informatique.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Gestion des emplyers\\informatique.cs",
+              "RelativeDocumentMoniker": "informatique.cs",
+              "ToolTip": "C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Gestion des emplyers\\informatique.cs [Design]",
+              "RelativeToolTip": "informatique.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-18T09:01:19.364Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "gestion_emp.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Gestion des emplyers\\gestion_emp.cs",
+              "RelativeDocumentMoniker": "gestion_emp.cs",
+              "ToolTip": "C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Gestion des emplyers\\gestion_emp.cs [Design]",
+              "RelativeToolTip": "gestion_emp.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-02T20:38:42.944Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Gestion des emplyers\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Gestion des emplyers\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-02T20:05:30.494Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "secretariat.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Gestion des emplyers\\secretariat.cs",
+              "RelativeDocumentMoniker": "secretariat.cs",
+              "ToolTip": "C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Gestion des emplyers\\secretariat.cs [Design]",
+              "RelativeToolTip": "secretariat.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-02T21:00:11.255Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "informatique.cs",
+              "DocumentMoniker": "C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Gestion des emplyers\\informatique.cs",
+              "RelativeDocumentMoniker": "informatique.cs",
+              "ToolTip": "C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Gestion des emplyers\\informatique.cs",
+              "RelativeToolTip": "informatique.cs",
+              "ViewState": "AgIAAJoAAAAAAAAAAIAxwKkAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-18T09:01:29.019Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "comptabilit\u00E9.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Gestion des emplyers\\comptabilit\u00E9.cs",
+              "RelativeDocumentMoniker": "comptabilit\u00E9.cs",
+              "ToolTip": "C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Gestion des emplyers\\comptabilit\u00E9.cs [Design]",
+              "RelativeToolTip": "comptabilit\u00E9.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-18T09:25:04.134Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "comptabilit\u00E9.cs",
+              "DocumentMoniker": "C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Gestion des emplyers\\comptabilit\u00E9.cs",
+              "RelativeDocumentMoniker": "comptabilit\u00E9.cs",
+              "ToolTip": "C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Gestion des emplyers\\comptabilit\u00E9.cs",
+              "RelativeToolTip": "comptabilit\u00E9.cs",
+              "ViewState": "AgIAAH4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-18T09:25:08.914Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "secretariat.cs",
+              "DocumentMoniker": "C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Gestion des emplyers\\secretariat.cs",
+              "RelativeDocumentMoniker": "secretariat.cs",
+              "ToolTip": "C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Gestion des emplyers\\secretariat.cs",
+              "RelativeToolTip": "secretariat.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAAwG8AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-11T20:57:31.328Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

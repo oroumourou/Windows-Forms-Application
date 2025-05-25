@@ -1,0 +1,189 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Employee MS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C8532FE0-41AF-4C53-B83E-699647D2CBC5}|Employee MS.csproj|C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Employee MS\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C8532FE0-41AF-4C53-B83E-699647D2CBC5}|Employee MS.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8532FE0-41AF-4C53-B83E-699647D2CBC5}|Employee MS.csproj|C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Employee MS\\home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C8532FE0-41AF-4C53-B83E-699647D2CBC5}|Employee MS.csproj|solutionrelative:home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8532FE0-41AF-4C53-B83E-699647D2CBC5}|Employee MS.csproj|C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Employee MS\\salary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C8532FE0-41AF-4C53-B83E-699647D2CBC5}|Employee MS.csproj|solutionrelative:salary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8532FE0-41AF-4C53-B83E-699647D2CBC5}|Employee MS.csproj|c:\\users\\oroum\\onedrive\\bureau\\logiciel c#\\employee ms\\salary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8532FE0-41AF-4C53-B83E-699647D2CBC5}|Employee MS.csproj|solutionrelative:salary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8532FE0-41AF-4C53-B83E-699647D2CBC5}|Employee MS.csproj|C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Employee MS\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C8532FE0-41AF-4C53-B83E-699647D2CBC5}|Employee MS.csproj|solutionrelative:employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8532FE0-41AF-4C53-B83E-699647D2CBC5}|Employee MS.csproj|C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Employee MS\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8532FE0-41AF-4C53-B83E-699647D2CBC5}|Employee MS.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8532FE0-41AF-4C53-B83E-699647D2CBC5}|Employee MS.csproj|C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Employee MS\\Home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8532FE0-41AF-4C53-B83E-699647D2CBC5}|Employee MS.csproj|solutionrelative:Home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8532FE0-41AF-4C53-B83E-699647D2CBC5}|Employee MS.csproj|C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Employee MS\\view.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C8532FE0-41AF-4C53-B83E-699647D2CBC5}|Employee MS.csproj|solutionrelative:view.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8532FE0-41AF-4C53-B83E-699647D2CBC5}|Employee MS.csproj|C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Employee MS\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8532FE0-41AF-4C53-B83E-699647D2CBC5}|Employee MS.csproj|solutionrelative:employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8532FE0-41AF-4C53-B83E-699647D2CBC5}|Employee MS.csproj|C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Employee MS\\view.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8532FE0-41AF-4C53-B83E-699647D2CBC5}|Employee MS.csproj|solutionrelative:view.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "salary.cs",
+              "DocumentMoniker": "C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Employee MS\\salary.cs",
+              "RelativeDocumentMoniker": "salary.cs",
+              "ToolTip": "C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Employee MS\\salary.cs",
+              "RelativeToolTip": "salary.cs",
+              "ViewState": "AgIAAGcAAAAAAAAAAAAcwHgAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-29T12:17:39.536Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "salary.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Employee MS\\salary.cs",
+              "RelativeDocumentMoniker": "salary.cs",
+              "ToolTip": "C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Employee MS\\salary.cs [Design]",
+              "RelativeToolTip": "salary.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-29T11:41:42.168Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Employee.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Employee MS\\Employee.cs",
+              "RelativeDocumentMoniker": "Employee.cs",
+              "ToolTip": "C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Employee MS\\Employee.cs [Design]",
+              "RelativeToolTip": "Employee.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-19T23:54:28.173Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Employee MS\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Employee MS\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-19T21:29:24.836Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Employee MS\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Employee MS\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAADIAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-19T22:58:14.355Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Home.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Employee MS\\Home.cs",
+              "RelativeDocumentMoniker": "Home.cs",
+              "ToolTip": "C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Employee MS\\Home.cs [Design]",
+              "RelativeToolTip": "Home.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-19T21:56:40.907Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Home.cs",
+              "DocumentMoniker": "C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Employee MS\\Home.cs",
+              "RelativeDocumentMoniker": "Home.cs",
+              "ToolTip": "C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Employee MS\\Home.cs",
+              "RelativeToolTip": "Home.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAxwCwAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-19T23:51:30.362Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Employee MS\\Employee.cs",
+              "RelativeDocumentMoniker": "Employee.cs",
+              "ToolTip": "C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Employee MS\\Employee.cs",
+              "RelativeToolTip": "Employee.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAADQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-21T21:11:01.391Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "view.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Employee MS\\view.cs",
+              "RelativeDocumentMoniker": "view.cs",
+              "ToolTip": "C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Employee MS\\view.cs [Design]",
+              "RelativeToolTip": "view.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-22T12:16:07.794Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "view.cs",
+              "DocumentMoniker": "C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Employee MS\\view.cs",
+              "RelativeDocumentMoniker": "view.cs",
+              "ToolTip": "C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Employee MS\\view.cs",
+              "RelativeToolTip": "view.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAxwFUAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-22T19:14:32.218Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

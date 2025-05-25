@@ -1,0 +1,16 @@
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\GestionEmployer\bin\Debug\net8.0-windows\GestionEmployer.exe
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\GestionEmployer\bin\Debug\net8.0-windows\GestionEmployer.deps.json
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\GestionEmployer\bin\Debug\net8.0-windows\GestionEmployer.runtimeconfig.json
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\GestionEmployer\bin\Debug\net8.0-windows\GestionEmployer.dll
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\GestionEmployer\bin\Debug\net8.0-windows\GestionEmployer.pdb
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\GestionEmployer\obj\Debug\net8.0-windows\GestionEmployer.Form1.resources
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\GestionEmployer\obj\Debug\net8.0-windows\GestionEmployer.csproj.GenerateResource.cache
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\GestionEmployer\obj\Debug\net8.0-windows\GestionEmployer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\GestionEmployer\obj\Debug\net8.0-windows\GestionEmployer.AssemblyInfoInputs.cache
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\GestionEmployer\obj\Debug\net8.0-windows\GestionEmployer.AssemblyInfo.cs
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\GestionEmployer\obj\Debug\net8.0-windows\GestionEmployer.csproj.CoreCompileInputs.cache
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\GestionEmployer\obj\Debug\net8.0-windows\GestionEmployer.dll
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\GestionEmployer\obj\Debug\net8.0-windows\refint\GestionEmployer.dll
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\GestionEmployer\obj\Debug\net8.0-windows\GestionEmployer.pdb
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\GestionEmployer\obj\Debug\net8.0-windows\GestionEmployer.genruntimeconfig.cache
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\GestionEmployer\obj\Debug\net8.0-windows\ref\GestionEmployer.dll

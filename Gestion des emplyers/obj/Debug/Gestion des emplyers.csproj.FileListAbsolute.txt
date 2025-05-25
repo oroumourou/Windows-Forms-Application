@@ -1,0 +1,17 @@
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Gestion des emplyers\bin\Debug\Gestion des emplyers.exe.config
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Gestion des emplyers\bin\Debug\Gestion des emplyers.exe
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Gestion des emplyers\bin\Debug\Gestion des emplyers.pdb
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Gestion des emplyers\bin\Debug\Guna.UI2.dll
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Gestion des emplyers\obj\Debug\Gestion des emplyers.csproj.AssemblyReference.cache
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Gestion des emplyers\obj\Debug\Gestion_des_emplyers.Form1.resources
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Gestion des emplyers\obj\Debug\Gestion_des_emplyers.gestion_emp.resources
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Gestion des emplyers\obj\Debug\Gestion_des_emplyers.Properties.Resources.resources
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Gestion des emplyers\obj\Debug\Gestion_des_emplyers.secretariat.resources
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Gestion des emplyers\obj\Debug\Gestion des emplyers.csproj.GenerateResource.cache
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Gestion des emplyers\obj\Debug\Gestion des emplyers.csproj.CoreCompileInputs.cache
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Gestion des emplyers\obj\Debug\Gestion .59D3BE12.Up2Date
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Gestion des emplyers\obj\Debug\Gestion des emplyers.exe
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Gestion des emplyers\obj\Debug\Gestion des emplyers.pdb
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Gestion des emplyers\obj\Debug\Gestion_des_emplyers.comptabilité.resources
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Gestion des emplyers\obj\Debug\Gestion_des_emplyers.direction.resources
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Gestion des emplyers\obj\Debug\Gestion_des_emplyers.informatique.resources

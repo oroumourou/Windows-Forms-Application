@@ -1,0 +1,155 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Gestion_Employer\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E670ECE6-F77C-4905-AB6B-9E9A2A087D87}|Gestion_Employer.csproj|C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Gestion_Employer\\employ\u00E9s.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E670ECE6-F77C-4905-AB6B-9E9A2A087D87}|Gestion_Employer.csproj|solutionrelative:employ\u00E9s.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E670ECE6-F77C-4905-AB6B-9E9A2A087D87}|Gestion_Employer.csproj|c:\\users\\oroum\\onedrive\\bureau\\logiciel c#\\gestion_employer\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E670ECE6-F77C-4905-AB6B-9E9A2A087D87}|Gestion_Employer.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E670ECE6-F77C-4905-AB6B-9E9A2A087D87}|Gestion_Employer.csproj|C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Gestion_Employer\\employerinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E670ECE6-F77C-4905-AB6B-9E9A2A087D87}|Gestion_Employer.csproj|solutionrelative:employerinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E670ECE6-F77C-4905-AB6B-9E9A2A087D87}|Gestion_Employer.csproj|c:\\users\\oroum\\onedrive\\bureau\\logiciel c#\\gestion_employer\\employ\u00E9s.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E670ECE6-F77C-4905-AB6B-9E9A2A087D87}|Gestion_Employer.csproj|solutionrelative:employ\u00E9s.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E670ECE6-F77C-4905-AB6B-9E9A2A087D87}|Gestion_Employer.csproj|c:\\users\\oroum\\onedrive\\bureau\\logiciel c#\\gestion_employer\\employerinfo.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E670ECE6-F77C-4905-AB6B-9E9A2A087D87}|Gestion_Employer.csproj|solutionrelative:employerinfo.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E670ECE6-F77C-4905-AB6B-9E9A2A087D87}|Gestion_Employer.csproj|c:\\users\\oroum\\onedrive\\bureau\\logiciel c#\\gestion_employer\\gestion_employer.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E670ECE6-F77C-4905-AB6B-9E9A2A087D87}|Gestion_Employer.csproj|solutionrelative:gestion_employer.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E670ECE6-F77C-4905-AB6B-9E9A2A087D87}|Gestion_Employer.csproj|c:\\users\\oroum\\onedrive\\bureau\\logiciel c#\\gestion_employer\\employerinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E670ECE6-F77C-4905-AB6B-9E9A2A087D87}|Gestion_Employer.csproj|solutionrelative:employerinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E670ECE6-F77C-4905-AB6B-9E9A2A087D87}|Gestion_Employer.csproj|c:\\users\\oroum\\onedrive\\bureau\\logiciel c#\\gestion_employer\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E670ECE6-F77C-4905-AB6B-9E9A2A087D87}|Gestion_Employer.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EmployerInfo.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Gestion_Employer\\EmployerInfo.Designer.cs",
+              "RelativeDocumentMoniker": "EmployerInfo.Designer.cs",
+              "ToolTip": "C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Gestion_Employer\\EmployerInfo.Designer.cs",
+              "RelativeToolTip": "EmployerInfo.Designer.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-19T17:46:58.118Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Employ\u00E9s.cs",
+              "DocumentMoniker": "C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Gestion_Employer\\Employ\u00E9s.cs",
+              "RelativeDocumentMoniker": "Employ\u00E9s.cs",
+              "ToolTip": "C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Gestion_Employer\\Employ\u00E9s.cs",
+              "RelativeToolTip": "Employ\u00E9s.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAAADwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-11T10:38:28.165Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EmployerInfo.cs",
+              "DocumentMoniker": "C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Gestion_Employer\\EmployerInfo.cs",
+              "RelativeDocumentMoniker": "EmployerInfo.cs",
+              "ToolTip": "C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Gestion_Employer\\EmployerInfo.cs",
+              "RelativeToolTip": "EmployerInfo.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-13T17:20:34.548Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Employ\u00E9s.cs",
+              "DocumentMoniker": "C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Gestion_Employer\\Employ\u00E9s.cs",
+              "RelativeDocumentMoniker": "Employ\u00E9s.cs",
+              "ToolTip": "C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Gestion_Employer\\Employ\u00E9s.cs",
+              "RelativeToolTip": "Employ\u00E9s.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAAAGUAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-13T17:20:32.479Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Gestion_Employer\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Gestion_Employer\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-13T17:20:29.81Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Gestion_Employer.csproj",
+              "DocumentMoniker": "C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Gestion_Employer\\Gestion_Employer.csproj",
+              "RelativeDocumentMoniker": "Gestion_Employer.csproj",
+              "ToolTip": "C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Gestion_Employer\\Gestion_Employer.csproj",
+              "RelativeToolTip": "Gestion_Employer.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAASAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-08-13T17:18:25.488Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EmployerInfo.cs",
+              "DocumentMoniker": "C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Gestion_Employer\\EmployerInfo.cs",
+              "RelativeDocumentMoniker": "EmployerInfo.cs",
+              "ToolTip": "C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Gestion_Employer\\EmployerInfo.cs",
+              "RelativeToolTip": "EmployerInfo.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAACUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-13T17:17:42.23Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Gestion_Employer\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Gestion_Employer\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAB4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-13T17:15:39.405Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

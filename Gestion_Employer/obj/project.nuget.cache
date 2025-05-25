@@ -1,0 +1,39 @@
+{
+  "version": 2,
+  "dgSpecHash": "xuX3IWgf7FA=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Gestion_Employer\\Gestion_Employer.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\oroum\\.nuget\\packages\\microsoft.netcore.platforms\\5.0.0\\microsoft.netcore.platforms.5.0.0.nupkg.sha512",
+    "C:\\Users\\oroum\\.nuget\\packages\\microsoft.win32.registry\\4.7.0\\microsoft.win32.registry.4.7.0.nupkg.sha512",
+    "C:\\Users\\oroum\\.nuget\\packages\\runtime.native.system.data.sqlclient.sni\\4.7.0\\runtime.native.system.data.sqlclient.sni.4.7.0.nupkg.sha512",
+    "C:\\Users\\oroum\\.nuget\\packages\\runtime.win-arm64.runtime.native.system.data.sqlclient.sni\\4.4.0\\runtime.win-arm64.runtime.native.system.data.sqlclient.sni.4.4.0.nupkg.sha512",
+    "C:\\Users\\oroum\\.nuget\\packages\\runtime.win-x64.runtime.native.system.data.sqlclient.sni\\4.4.0\\runtime.win-x64.runtime.native.system.data.sqlclient.sni.4.4.0.nupkg.sha512",
+    "C:\\Users\\oroum\\.nuget\\packages\\runtime.win-x86.runtime.native.system.data.sqlclient.sni\\4.4.0\\runtime.win-x86.runtime.native.system.data.sqlclient.sni.4.4.0.nupkg.sha512",
+    "C:\\Users\\oroum\\.nuget\\packages\\system.data.sqlclient\\4.8.6\\system.data.sqlclient.4.8.6.nupkg.sha512",
+    "C:\\Users\\oroum\\.nuget\\packages\\system.security.accesscontrol\\5.0.0\\system.security.accesscontrol.5.0.0.nupkg.sha512",
+    "C:\\Users\\oroum\\.nuget\\packages\\system.security.principal.windows\\5.0.0\\system.security.principal.windows.5.0.0.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1603",
+      "level": "Warning",
+      "warningLevel": 1,
+      "message": "Microsoft.Win32.Registry 4.7.0 dépend de System.Security.AccessControl (>= 4.7.0), mais System.Security.AccessControl 4.7.0 est introuvable. Une meilleure correspondance approximative de System.Security.AccessControl 5.0.0 a été résolue.",
+      "libraryId": "System.Security.AccessControl",
+      "targetGraphs": [
+        "net8.0-windows7.0"
+      ]
+    },
+    {
+      "code": "NU1603",
+      "level": "Warning",
+      "warningLevel": 1,
+      "message": "System.Data.SqlClient 4.8.6 dépend de System.Security.Principal.Windows (>= 4.7.0), mais System.Security.Principal.Windows 4.7.0 est introuvable. Une meilleure correspondance approximative de System.Security.Principal.Windows 5.0.0 a été résolue.",
+      "libraryId": "System.Security.Principal.Windows",
+      "targetGraphs": [
+        "net8.0-windows7.0"
+      ]
+    }
+  ]
+}

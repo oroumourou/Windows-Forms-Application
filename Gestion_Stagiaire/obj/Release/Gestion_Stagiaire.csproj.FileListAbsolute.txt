@@ -1,0 +1,17 @@
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Gestion_Stagiaire\bin\Release\Gestion_Stagiaire.exe.config
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Gestion_Stagiaire\bin\Release\Gestion_Stagiaire.exe
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Gestion_Stagiaire\bin\Release\Gestion_Stagiaire.pdb
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Gestion_Stagiaire\obj\Release\Gestion_Stagiaire.csproj.AssemblyReference.cache
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Gestion_Stagiaire\obj\Release\Gestion_Stagiaire.Form1.resources
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Gestion_Stagiaire\obj\Release\Gestion_Stagiaire.nouveau.resources
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Gestion_Stagiaire\obj\Release\Gestion_Stagiaire.Properties.Resources.resources
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Gestion_Stagiaire\obj\Release\Gestion_Stagiaire.stagiaire.resources
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Gestion_Stagiaire\obj\Release\Gestion_Stagiaire.csproj.GenerateResource.cache
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Gestion_Stagiaire\obj\Release\Gestion_Stagiaire.csproj.CoreCompileInputs.cache
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Gestion_Stagiaire\obj\Release\Gestion_Stagiaire.exe
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Gestion_Stagiaire\obj\Release\Gestion_Stagiaire.pdb
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Gestion_Stagiaire\bin\Release\Gestion_Stagiaire.exe.manifest
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Gestion_Stagiaire\bin\Release\Gestion_Stagiaire.application
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Gestion_Stagiaire\obj\Release\Gestion_Stagiaire.TrustInfo.xml
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Gestion_Stagiaire\obj\Release\Gestion_Stagiaire.exe.manifest
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Gestion_Stagiaire\obj\Release\Gestion_Stagiaire.application

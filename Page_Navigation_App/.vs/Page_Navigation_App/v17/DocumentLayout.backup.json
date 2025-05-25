@@ -1,0 +1,143 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Page_Navigation_App\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{99312030-CF0D-4E39-9E9C-6AA5033B65C2}|Page_Navigation_App.csproj|c:\\users\\oroum\\onedrive\\bureau\\logiciel c#\\page_navigation_app\\view\\products.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{99312030-CF0D-4E39-9E9C-6AA5033B65C2}|Page_Navigation_App.csproj|solutionrelative:view\\products.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99312030-CF0D-4E39-9E9C-6AA5033B65C2}|Page_Navigation_App.csproj|c:\\users\\oroum\\onedrive\\bureau\\logiciel c#\\page_navigation_app\\view\\customers.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{99312030-CF0D-4E39-9E9C-6AA5033B65C2}|Page_Navigation_App.csproj|solutionrelative:view\\customers.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99312030-CF0D-4E39-9E9C-6AA5033B65C2}|Page_Navigation_App.csproj|c:\\users\\oroum\\onedrive\\bureau\\logiciel c#\\page_navigation_app\\view\\home.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{99312030-CF0D-4E39-9E9C-6AA5033B65C2}|Page_Navigation_App.csproj|solutionrelative:view\\home.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99312030-CF0D-4E39-9E9C-6AA5033B65C2}|Page_Navigation_App.csproj|c:\\users\\oroum\\onedrive\\bureau\\logiciel c#\\page_navigation_app\\model\\pagemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99312030-CF0D-4E39-9E9C-6AA5033B65C2}|Page_Navigation_App.csproj|solutionrelative:model\\pagemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99312030-CF0D-4E39-9E9C-6AA5033B65C2}|Page_Navigation_App.csproj|c:\\users\\oroum\\onedrive\\bureau\\logiciel c#\\page_navigation_app\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{99312030-CF0D-4E39-9E9C-6AA5033B65C2}|Page_Navigation_App.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99312030-CF0D-4E39-9E9C-6AA5033B65C2}|Page_Navigation_App.csproj|c:\\users\\oroum\\onedrive\\bureau\\logiciel c#\\page_navigation_app\\page_navigation_app.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{99312030-CF0D-4E39-9E9C-6AA5033B65C2}|Page_Navigation_App.csproj|solutionrelative:page_navigation_app.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99312030-CF0D-4E39-9E9C-6AA5033B65C2}|Page_Navigation_App.csproj|c:\\users\\oroum\\onedrive\\bureau\\logiciel c#\\page_navigation_app\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99312030-CF0D-4E39-9E9C-6AA5033B65C2}|Page_Navigation_App.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Products.xaml",
+              "DocumentMoniker": "C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Page_Navigation_App\\View\\Products.xaml",
+              "RelativeDocumentMoniker": "View\\Products.xaml",
+              "ToolTip": "C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Page_Navigation_App\\View\\Products.xaml",
+              "RelativeToolTip": "View\\Products.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-11-05T15:51:57.934Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Customers.xaml",
+              "DocumentMoniker": "C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Page_Navigation_App\\View\\Customers.xaml",
+              "RelativeDocumentMoniker": "View\\Customers.xaml",
+              "ToolTip": "C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Page_Navigation_App\\View\\Customers.xaml",
+              "RelativeToolTip": "View\\Customers.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-11-05T15:51:27.491Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Home.xaml",
+              "DocumentMoniker": "C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Page_Navigation_App\\View\\Home.xaml",
+              "RelativeDocumentMoniker": "View\\Home.xaml",
+              "ToolTip": "C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Page_Navigation_App\\View\\Home.xaml",
+              "RelativeToolTip": "View\\Home.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-11-05T15:50:57.525Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PageModel.cs",
+              "DocumentMoniker": "C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Page_Navigation_App\\Model\\PageModel.cs",
+              "RelativeDocumentMoniker": "Model\\PageModel.cs",
+              "ToolTip": "C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Page_Navigation_App\\Model\\PageModel.cs",
+              "RelativeToolTip": "Model\\PageModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-05T15:45:57.056Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Page_Navigation_App",
+              "DocumentMoniker": "C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Page_Navigation_App\\Page_Navigation_App.csproj",
+              "RelativeDocumentMoniker": "Page_Navigation_App.csproj",
+              "ToolTip": "C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Page_Navigation_App\\Page_Navigation_App.csproj",
+              "RelativeToolTip": "Page_Navigation_App.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-11-05T15:39:25.109Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Page_Navigation_App\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Page_Navigation_App\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-11-05T15:31:51.567Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Page_Navigation_App\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\oroum\\OneDrive\\Bureau\\Logiciel C#\\Page_Navigation_App\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-05T15:31:38.552Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

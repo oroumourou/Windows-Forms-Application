@@ -1,0 +1,16 @@
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Employer MS\bin\Debug\Employer MS.exe.config
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Employer MS\bin\Debug\Employer MS.exe
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Employer MS\bin\Debug\Employer MS.pdb
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Employer MS\bin\Debug\FontsInstaller.dll
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Employer MS\bin\Debug\Guna.UI2.dll
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Employer MS\bin\Debug\WiLBiT.dll
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Employer MS\bin\Debug\FontsInstaller.xml
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Employer MS\obj\Debug\Employer MS.csproj.AssemblyReference.cache
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Employer MS\obj\Debug\Employer_MS.Form1.resources
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Employer MS\obj\Debug\Employer_MS.Properties.Resources.resources
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Employer MS\obj\Debug\Employer MS.csproj.GenerateResource.cache
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Employer MS\obj\Debug\Employer MS.csproj.CoreCompileInputs.cache
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Employer MS\obj\Debug\Employer.3E9BEE10.Up2Date
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Employer MS\obj\Debug\Employer MS.exe
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Employer MS\obj\Debug\Employer MS.pdb
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Employer MS\obj\Debug\Employer_MS.Employees.resources

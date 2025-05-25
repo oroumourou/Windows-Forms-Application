@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35312.102
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Page_Navigation_App", "Page_Navigation_App.csproj", "{99312030-CF0D-4E39-9E9C-6AA5033B65C2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{99312030-CF0D-4E39-9E9C-6AA5033B65C2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{99312030-CF0D-4E39-9E9C-6AA5033B65C2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{99312030-CF0D-4E39-9E9C-6AA5033B65C2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{99312030-CF0D-4E39-9E9C-6AA5033B65C2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F1C11566-1B15-4295-84F1-9F47054C5A74}
+	EndGlobalSection
+EndGlobal

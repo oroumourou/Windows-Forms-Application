@@ -1,0 +1,14 @@
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Employee MS\bin\Debug\Employee MS.exe.config
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Employee MS\bin\Debug\Employee MS.exe
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Employee MS\bin\Debug\Employee MS.pdb
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Employee MS\obj\Debug\Employee MS.csproj.AssemblyReference.cache
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Employee MS\obj\Debug\Employee_MS.Form1.resources
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Employee MS\obj\Debug\Employee_MS.Home.resources
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Employee MS\obj\Debug\Employee_MS.Properties.Resources.resources
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Employee MS\obj\Debug\Employee MS.csproj.GenerateResource.cache
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Employee MS\obj\Debug\Employee MS.csproj.CoreCompileInputs.cache
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Employee MS\obj\Debug\Employee MS.exe
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Employee MS\obj\Debug\Employee MS.pdb
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Employee MS\obj\Debug\Employee_MS.Employee.resources
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Employee MS\obj\Debug\Employee_MS.view.resources
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Employee MS\obj\Debug\Employee_MS.salary.resources

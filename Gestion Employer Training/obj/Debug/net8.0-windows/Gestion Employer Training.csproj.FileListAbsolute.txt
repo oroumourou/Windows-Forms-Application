@@ -1,0 +1,16 @@
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Gestion Employer Training\bin\Debug\net8.0-windows\Gestion Employer Training.exe
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Gestion Employer Training\bin\Debug\net8.0-windows\Gestion Employer Training.deps.json
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Gestion Employer Training\bin\Debug\net8.0-windows\Gestion Employer Training.runtimeconfig.json
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Gestion Employer Training\bin\Debug\net8.0-windows\Gestion Employer Training.dll
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Gestion Employer Training\bin\Debug\net8.0-windows\Gestion Employer Training.pdb
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Gestion Employer Training\obj\Debug\net8.0-windows\Gestion_Employer_Training.Form1.resources
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Gestion Employer Training\obj\Debug\net8.0-windows\Gestion Employer Training.csproj.GenerateResource.cache
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Gestion Employer Training\obj\Debug\net8.0-windows\Gestion Employer Training.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Gestion Employer Training\obj\Debug\net8.0-windows\Gestion Employer Training.AssemblyInfoInputs.cache
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Gestion Employer Training\obj\Debug\net8.0-windows\Gestion Employer Training.AssemblyInfo.cs
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Gestion Employer Training\obj\Debug\net8.0-windows\Gestion Employer Training.csproj.CoreCompileInputs.cache
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Gestion Employer Training\obj\Debug\net8.0-windows\Gestion Employer Training.dll
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Gestion Employer Training\obj\Debug\net8.0-windows\refint\Gestion Employer Training.dll
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Gestion Employer Training\obj\Debug\net8.0-windows\Gestion Employer Training.pdb
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Gestion Employer Training\obj\Debug\net8.0-windows\Gestion Employer Training.genruntimeconfig.cache
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\Gestion Employer Training\obj\Debug\net8.0-windows\ref\Gestion Employer Training.dll

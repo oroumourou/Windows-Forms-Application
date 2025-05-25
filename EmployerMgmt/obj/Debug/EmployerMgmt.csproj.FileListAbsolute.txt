@@ -1,0 +1,15 @@
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\EmployerMgmt\bin\Debug\EmployerMgmt.exe.config
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\EmployerMgmt\bin\Debug\EmployerMgmt.exe
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\EmployerMgmt\bin\Debug\EmployerMgmt.pdb
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\EmployerMgmt\obj\Debug\EmployerMgmt.csproj.AssemblyReference.cache
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\EmployerMgmt\obj\Debug\EmployerMgmt.Properties.Resources.resources
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\EmployerMgmt\obj\Debug\EmployerMgmt.csproj.GenerateResource.cache
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\EmployerMgmt\obj\Debug\EmployerMgmt.csproj.CoreCompileInputs.cache
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\EmployerMgmt\obj\Debug\EmployerMgmt.exe
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\EmployerMgmt\obj\Debug\EmployerMgmt.pdb
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\EmployerMgmt\obj\Debug\EmployerMgmt.Depatment.resources
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\EmployerMgmt\obj\Debug\EmployerMgmt.Employees.resources
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\EmployerMgmt\obj\Debug\EmployerMgmt.Login.resources
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\EmployerMgmt\obj\Debug\EmployerMgmt.Salaries.resources
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\EmployerMgmt\bin\Debug\Guna.UI2.dll
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\EmployerMgmt\obj\Debug\Employer.70C36B41.Up2Date

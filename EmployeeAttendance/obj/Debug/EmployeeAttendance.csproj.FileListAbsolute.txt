@@ -1,0 +1,11 @@
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\EmployeeAttendance\bin\Debug\EmployeeAttendance.exe.config
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\EmployeeAttendance\bin\Debug\EmployeeAttendance.exe
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\EmployeeAttendance\bin\Debug\EmployeeAttendance.pdb
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\EmployeeAttendance\obj\Debug\EmployeeAttendance.csproj.AssemblyReference.cache
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\EmployeeAttendance\obj\Debug\EmployeeAttendance.Form1.resources
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\EmployeeAttendance\obj\Debug\EmployeeAttendance.Properties.Resources.resources
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\EmployeeAttendance\obj\Debug\EmployeeAttendance.csproj.GenerateResource.cache
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\EmployeeAttendance\obj\Debug\EmployeeAttendance.csproj.CoreCompileInputs.cache
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\EmployeeAttendance\obj\Debug\EmployeeAttendance.exe
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\EmployeeAttendance\obj\Debug\EmployeeAttendance.pdb
+C:\Users\oroum\OneDrive\Bureau\Logiciel C#\EmployeeAttendance\obj\Debug\EmployeeAttendance.Employee.resources
